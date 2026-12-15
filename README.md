@@ -1,6 +1,6 @@
 # 万稿汇 AIMedia｜公众号 AI 写作、自动排版、去 AI 味与多平台发布
 
-> 由 [器灵AI开放平台](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia)（ToolSouls）维护。
+> 由 [器灵AI](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia)（ToolSouls）维护。
 
 **开源微信公众号 AI 写作工具：找热点、写文章、生成爆款标题、自动排版、降低 AI 痕迹，并发布到微信公众号、百家号、头条号和小红书。**
 
@@ -14,7 +14,7 @@
 - **自动托管**：设置素材来源、写作 Skill、是否去 AI、排版方式、目标账号和运行时间，按计划完成创作与发布。
 - **Skill 扩展**：内置写作与公众号排版 Skill，也支持导入自定义 Skill ZIP，并自动检查官方 Skill 更新。
 
-[代码仓库](https://github.com/ToolSouls/AiMedia-2.0) · [下载软件](https://gitee.com/gongdnq/ten-thousand-manuscripts-hub/releases#release-latest) · [问题反馈](https://github.com/ToolSouls/AiMedia-2.0/issues) · [器灵AI开放平台官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia) · [ToolSouls 开源组织](https://github.com/ToolSouls)
+[代码仓库](https://github.com/ToolSouls/AiMedia-2.0) · [下载软件](https://gitee.com/gongdnq/ten-thousand-manuscripts-hub/releases#release-latest) · [问题反馈](https://github.com/ToolSouls/AiMedia-2.0/issues) · [器灵AI官网](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia) · [ToolSouls 开源组织](https://github.com/ToolSouls)
 
 ## 支持平台：微信公众号、百家号、头条号、小红书
 
@@ -70,7 +70,7 @@
 
 ## 器灵 AI，让创作更省事
 
-不想研究接口地址和模型配置？使用 **[器灵AI开放平台](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia)**，在万稿汇中一键授权，即可使用文本模型与去 AI 味服务。
+不想研究接口地址和模型配置？使用 **[器灵AI](https://toolsoul.daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia)**，在万稿汇中一键授权，即可使用文本模型与去 AI 味服务。
 
 我们也持续开源 AI 工具与 Agent Skills，欢迎关注 **[ToolSouls 开源组织](https://github.com/ToolSouls)**，一起使用、反馈和改进。
 
