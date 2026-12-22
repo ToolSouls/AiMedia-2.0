@@ -14,6 +14,14 @@
 - **自动托管**：设置素材来源、写作 Skill、是否去 AI、排版方式、目标账号和运行时间，按计划完成创作与发布。
 - **Skill 扩展**：内置写作与公众号排版 Skill，也支持导入自定义 Skill ZIP，并自动检查官方 Skill 更新。
 
+## 视频演示
+
+<a href="https://www.bilibili.com/video/BV1EZUrzsEgA/">
+  <img src="docs/video-cover.jpg" width="720" alt="公众号爆文流量主全流程拆解｜AI 赋能内容，副业实操思路">
+</a>
+
+视频从公众号爆文流量主变现逻辑出发，分享 AI 赋能内容创作的实操思路与避坑要点。
+
 [代码仓库](https://github.com/ToolSouls/AiMedia-2.0) · [下载软件](https://gitee.com/gongdnq/ten-thousand-manuscripts-hub/releases#release-latest) · [问题反馈](https://github.com/ToolSouls/AiMedia-2.0/issues) · [器灵AI官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia) · [ToolSouls 开源组织](https://github.com/ToolSouls)
 
 ## 支持平台：微信公众号、百家号、头条号、小红书
