@@ -1,6 +1,8 @@
 # 万稿汇 AIMedia｜公众号 AI 写作、自动排版、去 AI 味与多平台发布
 
 > 由 [器灵AI](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia)（ToolSouls）维护。
+>
+> GitHub 与 Gitee 仓库同步开源代码与使用文档；Windows 安装包请从 Gitee Releases 下载。
 
 **开源微信公众号 AI 写作工具：找热点、写文章、生成爆款标题、自动排版、降低 AI 痕迹，并发布到微信公众号、百家号、头条号和小红书。**
 
@@ -22,7 +24,7 @@
 
 视频从公众号爆文流量主变现逻辑出发，分享 AI 赋能内容创作的实操思路与避坑要点。
 
-[代码仓库](https://github.com/ToolSouls/AiMedia-2.0) · [下载软件](https://gitee.com/gongdnq/ten-thousand-manuscripts-hub/releases#release-latest) · [问题反馈](https://github.com/ToolSouls/AiMedia-2.0/issues) · [器灵AI官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia) · [ToolSouls 开源组织](https://github.com/ToolSouls)
+[GitHub 源码](https://github.com/ToolSouls/AiMedia-2.0) · [Gitee 源码](https://gitee.com/gongdnq/ten-thousand-manuscripts-hub) · [下载软件](https://gitee.com/gongdnq/ten-thousand-manuscripts-hub/releases#release-latest) · [问题反馈](https://github.com/ToolSouls/AiMedia-2.0/issues) · [器灵AI官网](https://daniu7.cn/?utm_source=github&utm_medium=repo_readme&utm_campaign=aimedia) · [ToolSouls 开源组织](https://github.com/ToolSouls)
 
 ## 支持平台：微信公众号、百家号、头条号、小红书
 
